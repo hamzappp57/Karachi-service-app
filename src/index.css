@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-accent: #D1FF1A;
+  --color-brand-bg: #0A0A0B;
+  --color-brand-card: #151517;
+  --color-brand-border: #28282A;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-zinc-100 font-sans antialiased selection:bg-brand-accent selection:text-black;
+  }
+}
+
+.bento-card {
+  @apply bg-brand-card border border-brand-border rounded-[24px] p-6 transition-all duration-300 hover:border-brand-accent/50;
+}
+
+.map-gradient {
+  background: radial-gradient(circle at center, #1C1C1E 0%, #0A0A0B 100%);
+}
+
+.accent-text {
+  @apply text-brand-accent;
+}

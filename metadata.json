@@ -1,0 +1,12 @@
+{
+  "name": "BYko",
+  "description": "High-performance cycling companion with AI-powered route planning, real-time ride tracking simulation, and detailed performance analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Route Generation",
+    "Ride Analytics",
+    "Performance Tracking"
+  ]
+}
